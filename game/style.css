@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #050816; color: #dfe8ff; font-family: "Segoe UI", system-ui, sans-serif; }
+#wrap { max-width: 1000px; margin: 0 auto; padding: 16px; }
+header h1 { margin: 0; letter-spacing: 4px; color: #ffd166; font-size: 28px; }
+header .sub { margin: 6px 0 12px; color: #9fb3e8; }
+#stage { position: relative; border: 2px solid #2a3a6b; border-radius: 12px; overflow: hidden; background: #070b1d; }
+canvas { display: block; width: 100%; height: auto; }
+#hud { display: flex; gap: 18px; flex-wrap: wrap; padding: 8px 12px; background: #0c1330; border-top: 2px solid #2a3a6b; font-size: 15px; }
+#hud b { color: #ffd166; }
+#log { height: 92px; overflow-y: auto; padding: 8px 12px; background: #080d22; font-size: 13px; line-height: 1.5; color: #a9c0ef; border-top: 1px solid #22305e; }
+#log div:first-child { color: #ffd166; }
+footer { margin-top: 10px; color: #8ea3d6; font-size: 13px; line-height: 1.6; }

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlight Salvage — a space exploration game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <header>
+    <h1>STARLIGHT SALVAGE</h1>
+    <p class="sub">Fly the salvage ship <b>SS Kestrel</b> through the Vela Drift. Visit all five
+    survey sites, collect <b>100 salvage</b>, and make it home before your fuel runs out.</p>
+  </header>
+  <div id="stage">
+    <canvas id="game" width="960" height="600"></canvas>
+    <div id="hud">
+      <span>🛰 Salvage <b id="h-salvage">0</b>/100</span>
+      <span>⛽ Fuel <b id="h-fuel">100</b>%</span>
+      <span>🛡 Hull <b id="h-hull">100</b>%</span>
+      <span>📍 Sites <b id="h-sites">0</b>/5</span>
+      <span>⏱ <b id="h-time">3:00</b></span>
+    </div>
+    <div id="log" aria-label="Expedition log"></div>
+  </div>
+  <footer>
+    <b>Fly:</b> WASD / arrow keys to thrust &nbsp;·&nbsp; <b>Click</b> a planet to set an autopilot waypoint
+    &nbsp;·&nbsp; <b>Space</b> to scan / collect when close &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart
+    <br>Dock at <b>Home Station</b> to refuel. Asteroids damage your hull — steer around them.
+    No network, no sign-up: everything runs from these files.
+  </footer>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
